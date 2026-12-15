@@ -1,0 +1,10 @@
+streamlit>=1.50
+pandas
+numpy
+plotly
+xgboost
+prophet
+scikit-learn
+matplotlib
+seaborn
+requests

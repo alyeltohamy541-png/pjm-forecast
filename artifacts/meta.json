@@ -1,0 +1,47 @@
+{
+  "target": "PJM_MW (Electricity Demand)",
+  "features": [
+    "hour",
+    "dayofweek",
+    "is_weekend",
+    "month",
+    "quarter",
+    "dayofyear",
+    "weekofyear",
+    "is_holiday",
+    "lag_24",
+    "lag_48",
+    "lag_72",
+    "lag_168",
+    "lag_336",
+    "roll_mean_24",
+    "roll_mean_168",
+    "roll_std_24"
+  ],
+  "lags": [
+    24,
+    48,
+    72,
+    168,
+    336
+  ],
+  "best_n_estimators": 98,
+  "data_start": "2021-12-15 00:00:00",
+  "last_actual": "2026-12-14 23:00:00",
+  "train_end": "2025-12-31 23:00",
+  "test_start": "2026-01-01 00:00",
+  "forecast_end": "2026-12-31 23:00",
+  "metrics": {
+    "XGBoost": {
+      "MAE": 4259.031764472581,
+      "RMSE": 5855.144796671657,
+      "MAPE_%": 4.111219106995478
+    },
+    "Prophet": {
+      "MAE": 9508.08428615644,
+      "RMSE": 11371.479903981879,
+      "MAPE_%": 9.797568458932076
+    }
+  },
+  "best_model": "XGBoost"
+}
